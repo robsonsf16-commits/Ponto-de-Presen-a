@@ -1,0 +1,6 @@
+{
+  "name": "Ponto de Presença",
+  "description": "Sistema de registro de ponto de presença com importação de lista, marcação de dia e horário de chegada e exportação de relatório em PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
